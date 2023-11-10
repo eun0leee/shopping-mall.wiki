@@ -4,7 +4,6 @@
 # 2.📜 회의록
 * [2022. 11. 18.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-11.-18.)
 * [2022. 11. 29.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-11.-29.)
-* [2022. 12. 07.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-07.)
 * [2022. 12. 13.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-13.)
 * [2022. 12. 20.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-20.)
 * [2022. 12. 26.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-26.)
