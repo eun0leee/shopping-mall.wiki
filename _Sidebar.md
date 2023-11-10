@@ -1,15 +1,15 @@
 # 1.🏠 홈
-[홈 바로가기](https://github.com/shopping-mall-Frontend/shopping-mall/wiki)
+[홈 바로가기](https://github.com/eun0leee/shopping-mall/wiki)
 
 # 2.📜 회의록
-* [2022. 11. 18.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-11.-18.)
-* [2022. 11. 29.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-11.-29.)
-* [2022. 12. 13.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-13.)
-* [2022. 12. 20.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-20.)
-* [2022. 12. 26.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-26.)
-* [2022. 12. 27.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-27.)
-* [2022. 12. 29.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-29.)
-* [2022. 12. 30.](https://github.com/shopping-mall-Frontend/shopping-mall/wiki/2022.-12.-30.)
+* [2022. 11. 18.](https://github.com/eun0leee/shopping-mall/wiki/2022.-11.-18.)
+* [2022. 11. 29.](https://github.com/eun0leee/shopping-mall/wiki/2022.-11.-29.)
+* [2022. 12. 13.](https://github.com/eun0leee/shopping-mall/wiki/2022.-12.-13.)
+* [2022. 12. 20.](https://github.com/eun0leee/shopping-mall/wiki/2022.-12.-20.)
+* [2022. 12. 26.](https://github.com/eun0leee/shopping-mall/wiki/2022.-12.-26.)
+* [2022. 12. 27.](https://github.com/eun0leee/shopping-mall/wiki/2022.-12.-27.)
+* [2022. 12. 29.](https://github.com/eun0leee/shopping-mall/wiki/2022.-12.-29.)
+* [2022. 12. 30.](https://github.com/eun0leee/shopping-mall/wiki/2022.-12.-30.)
 
 
 # 3.👩‍👩‍👧‍👧 팀원별 진행과정
